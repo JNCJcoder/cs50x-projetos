@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: Very slow to sort random data (6.040s) and relatively fast with sorted data (0.809s).
+
+sort2 uses: Merge Sort
+
+How do you know?: Much faster than others for sorting random data (0.932s) and sorted data (0.824s).
+
+sort3 uses: Selection Sort
+
+How do you know?: Slow in all scenarios, with random data (2.673s) and sorted data (2.929s).

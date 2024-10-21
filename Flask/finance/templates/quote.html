@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Quote Stock
+{% endblock %}
+
+{% block main %}
+<div class="container mt-4">
+    <h1 class="mb-4">Quote Stock</h1>
+    <form action="/quote" method="post">
+        <div class="form-group">
+            <label for="symbol">Stock Symbol</label>
+            <input type="text" id="symbol" name="symbol" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Get Quote</button>
+    </form>
+    <a href="/" class="btn btn-secondary mt-4">Back to Home</a>
+</div>
+{% endblock %}

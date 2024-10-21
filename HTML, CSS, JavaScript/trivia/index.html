@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            document.addEventListener("DOMContentLoaded", function()
+            {
+                const correctOption = document.querySelector(".correct");
+                const incorrectOptions = document.querySelectorAll(".incorrect");
+                const feedbackPart1 = document.querySelector("#feedbackPart1");
+                const feedbackPart2 = document.querySelector("#feedbackPart2");
+                const inputPart2 = document.querySelector("#inputPart2");
+                const checkPart2 = document.querySelector("#checkPart2");
+
+                correctOption.addEventListener("click", function()
+                {
+                    correctOption.style.backgroundColor = "green";
+                    feedbackPart1.innerHTML = "<b>Correct!</b>";
+                });
+
+                for (const option of incorrectOptions)
+                {
+                    option.addEventListener("click", function()
+                    {
+                        option.style.backgroundColor = "red";
+                        feedbackPart1.innerHTML = "<b>Incorrect!</b>";
+                    });
+                }
+
+                checkPart2.addEventListener("click", function()
+                {
+                    const value = inputPart2.value.toLowerCase();
+
+                    if (value == "são paulo" || value == "sao paulo")
+                    {
+                        inputPart2.style.backgroundColor = "green";
+                        feedbackPart2.innerHTML = "<b>Correct!</b>";
+                    }
+                    else
+                    {
+                        inputPart2.style.backgroundColor = "red";
+                        feedbackPart2.innerHTML = "<b>Incorrect!</b>";
+                    }
+                });
+
+            });
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <h3>What is the name of the capital of Brazil?</h3>
+
+                <button class="incorrect">Rio de Janeiro</button>
+                <button class="incorrect">São Paulo</button>
+                <button class="correct">Brasília</button>
+                <button class="incorrect">Bahia</button>
+                <button class="incorrect">Minas Gerais</button>
+                <p id="feedbackPart1"></p>
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <h3>What is the largest metropolis in Brazil?</h3>
+
+                <input type="text" id="inputPart2"></input>
+                <button id="checkPart2">Check</button>
+                <p id="feedbackPart2"></p>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,101 @@
+body, html
+{
+    height: 100%;
+    padding: 0;
+    margin: 0 auto;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+    color: #000000;
+    background-image: url("assets/bg.jpg");
+    background-size: cover;
+}
+
+ul
+{
+    list-style: none;
+}
+
+a
+{
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+    color: #ffffff !important;
+}
+
+a:hover
+{
+    color: #bbbbbb !important;
+}
+
+.a-active
+{
+    border-bottom: 2px solid #ffff00;
+}
+
+.a-active:hover
+{
+    border-bottom: 2px solid #b5b500;
+}
+
+.firstLetter
+{
+    font-weight: bolder;
+    color: #ffff00 !important;
+}
+
+.main-title
+{
+    position: relative;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.main-title h1
+{
+    font-size: 3rem;
+}
+
+.navbar
+{
+    position: relative;
+    background: rgba(0,0,0,0.800);
+}
+
+.navbar-brand
+{
+    font-size: 60px;
+}
+
+.navbar-toggler
+{
+    background-color: #ffff00 !important;
+}
+
+.container
+{
+    color: #ffffff;
+}
+
+.middle-container
+{
+    background-color: rgba(0, 0, 0, 0.800) !important;
+    height: 100% !important;
+    padding-bottom: 20px;
+    scroll-behavior: auto;
+}
+
+.btn
+{
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+}
+
+.footer
+{
+    position: fixed;
+    padding: 20px 0px;
+    width: 100%;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.800);
+}

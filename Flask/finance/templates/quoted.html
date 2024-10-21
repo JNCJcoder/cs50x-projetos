@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Stock Quote
+{% endblock %}
+
+{% block main %}
+<div class="container mt-4">
+    <h1 class="mb-4">Stock Quote</h1>
+    {% if stock %}
+        <h2 class="mb-3">Stock: {{ stock.symbol }}</h2>
+        <p class="lead">Price: {{ stock.price | usd }}</p>
+        <form action="/buy" method="get" class="mb-4">
+            <input type="hidden" name="symbol" value="{{ stock.symbol }}">
+            <button type="submit" class="btn btn-primary">Buy</button>
+        </form>
+        <a href="/quote" class="btn btn-secondary">Get another quote</a>
+    {% else %}
+        <p class="text-danger">Stock symbol not found. Please try again.</p>
+        <a href="/quote" class="btn btn-secondary">Return to Quote Page</a>
+    {% endif %}
+    <a href="/" class="btn btn-secondary mt-4">Back to Home</a>
+</div>
+{% endblock %}
