@@ -1,7 +1,6 @@
 # 🌌 Asteroid Storm
 
-<img src=".github/image.png" style="width:400px">
-
+<img src=".github/Asteroid-Storm.webp" style="width:400px">
 
 ## 💻 Sobre o Projeto
 
