@@ -1,5 +1,7 @@
 # CS50x 2024
 
+<img src="./.github/projetos-cs50x.webp" style="width:500px">
+
 Este repositório reúne todos os projetos e exercícios que desenvolvi ao longo do curso [**CS50x 2024**](https://cs50.harvard.edu/x/2024/) de Harvard.
 
 ### 🐱 Semana 0 – Scratch
